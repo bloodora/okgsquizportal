@@ -1,0 +1,14 @@
+{
+  "name": "OKGS Quiz Portal",
+  "description": "Omar Kinder Garten School (OKGS) - A clean, modern online MCQ quiz system for students and teachers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered exam generation",
+    "Real-time monitoring",
+    "Multi-role dashboards",
+    "Advanced anti-cheat system"
+  ]
+}
